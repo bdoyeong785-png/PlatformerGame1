@@ -1,0 +1,12 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class main2 : MonoBehaviour
+{
+    public void RetryGame()
+    {
+        SceneManager.LoadScene("main2");
+    }
+}
